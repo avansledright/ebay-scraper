@@ -1,0 +1,4 @@
+# eBay OAuth and API requirements
+requests>=2.25.0
+pandas>=1.0.0
+pyyaml>=5.4.0
